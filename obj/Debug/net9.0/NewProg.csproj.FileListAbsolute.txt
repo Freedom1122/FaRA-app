@@ -1,0 +1,14 @@
+C:\Users\User\Documents\NewProg\bin\Debug\net9.0\NewProg.exe
+C:\Users\User\Documents\NewProg\bin\Debug\net9.0\NewProg.deps.json
+C:\Users\User\Documents\NewProg\bin\Debug\net9.0\NewProg.runtimeconfig.json
+C:\Users\User\Documents\NewProg\bin\Debug\net9.0\NewProg.dll
+C:\Users\User\Documents\NewProg\bin\Debug\net9.0\NewProg.pdb
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.AssemblyInfoInputs.cache
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.AssemblyInfo.cs
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.dll
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\refint\NewProg.dll
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.pdb
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\NewProg.genruntimeconfig.cache
+C:\Users\User\Documents\NewProg\obj\Debug\net9.0\ref\NewProg.dll
